@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 224" width="760" height="224" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="title">Every REST call is one request and one response</title>
+<desc id="desc">A request labelled GET /books/42 travels from the client to the server. A response labelled 200 OK plus JSON travels back.</desc>
+<style>
+.bg{fill:#ffffff;stroke:#d0d7de}
+.ink{fill:#1f2328}
+.mut{fill:#59636e}
+.box{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1.5}
+.ln{stroke:#8c959f;stroke-width:1.5;fill:none}
+.dash{stroke-dasharray:4 4}
+.head{fill:#8c959f}
+.life{stroke:#d0d7de;stroke-width:1.5}
+.acc{fill:#0969da}
+.accln{stroke:#0969da;stroke-width:2;fill:none}
+.accbox{fill:#ddf4ff;stroke:#0969da;stroke-width:2}
+.ok{fill:#1a7f37}
+.okln{stroke:#1a7f37;stroke-width:1.5;fill:none}
+.okbox{fill:#dafbe1;stroke:#1a7f37;stroke-width:2}
+.bad{fill:#cf222e}
+.tok{fill:#bf8700}
+.note{fill:#ffffff;stroke:#d0d7de;stroke-width:1.5}
+@media (prefers-color-scheme: dark){
+.bg{fill:#0d1117;stroke:#3d444d}
+.ink{fill:#f0f6fc}
+.mut{fill:#9198a1}
+.box{fill:#151b23;stroke:#3d444d}
+.ln{stroke:#656c76}
+.head{fill:#656c76}
+.life{stroke:#3d444d}
+.acc{fill:#4493f8}
+.accln{stroke:#4493f8}
+.accbox{fill:#121d2f;stroke:#4493f8}
+.ok{fill:#3fb950}
+.okln{stroke:#3fb950}
+.okbox{fill:#12261e;stroke:#3fb950}
+.bad{fill:#f85149}
+.tok{fill:#d29922}
+.note{fill:#0d1117;stroke:#3d444d}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.req{transform:translateX(110px);animation:req 6s ease-in-out infinite}.res{transform:translateX(-110px);animation:res 6s ease-in-out infinite}.work{opacity:0;animation:work 6s ease-in-out infinite}@keyframes req{0%{opacity:0;transform:translateX(0)}4%{opacity:1;transform:translateX(0)}38%{opacity:1;transform:translateX(220px)}43%,100%{opacity:0;transform:translateX(220px)}}@keyframes res{0%,52%{opacity:0;transform:translateX(0)}56%{opacity:1;transform:translateX(0)}90%{opacity:1;transform:translateX(-220px)}95%,100%{opacity:0;transform:translateX(-220px)}}@keyframes work{0%,40%{opacity:0}47%{opacity:1}55%,100%{opacity:0}}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="head"/></marker><marker id="arrow-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ok"/></marker><marker id="arrow-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="acc"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="223" rx="10" class="bg"/>
+<text x="24" y="36" class="ink" font-size="15" font-weight="600">Every REST call is one request and one response</text>
+<rect x="40" y="84" width="160" height="110" rx="10" class="box"/>
+<text x="120" y="134" class="ink" font-size="13" text-anchor="middle" font-weight="600">Client</text>
+<text x="120" y="154" class="mut" font-size="12" text-anchor="middle">browser, app or script</text>
+<rect x="560" y="84" width="160" height="110" rx="10" class="box"/>
+<rect x="560" y="84" width="160" height="110" rx="10" class="accln work"/>
+<text x="640" y="134" class="ink" font-size="13" text-anchor="middle" font-weight="600">Server</text>
+<text x="640" y="154" class="mut" font-size="12" text-anchor="middle">api.example.com</text>
+<line x1="200" y1="118" x2="558" y2="118" class="ln" marker-end="url(#arrow)"/>
+<line x1="560" y1="164" x2="202" y2="164" class="ln" marker-end="url(#arrow)"/>
+<text x="380" y="96" class="mut" font-size="12" text-anchor="middle">1. Request: method, URL, headers, body</text>
+<text x="380" y="200" class="mut" font-size="12" text-anchor="middle">2. Response: status code, headers, body</text>
+<g transform="translate(205,118)"><g class="req"><rect x="0" y="-15" width="130" height="30" rx="15" class="accbox"/><text x="65" y="4" class="ink" font-size="12" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">GET /books/42</text></g></g>
+<g transform="translate(425,164)"><g class="res"><rect x="0" y="-15" width="130" height="30" rx="15" class="okbox"/><text x="65" y="4" class="ink" font-size="12" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">200 OK + JSON</text></g></g>
+</svg>

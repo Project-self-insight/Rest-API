@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 362" width="760" height="362" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="title">A 304 lets the client reuse its copy, with no body to download</title>
+<desc id="desc">The client sends GET and gets 200 with an ETag and the full body. Later it sends GET with If-None-Match, and the server answers 304 Not Modified with no body.</desc>
+<style>
+.bg{fill:#ffffff;stroke:#d0d7de}
+.ink{fill:#1f2328}
+.mut{fill:#59636e}
+.box{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1.5}
+.ln{stroke:#8c959f;stroke-width:1.5;fill:none}
+.dash{stroke-dasharray:4 4}
+.head{fill:#8c959f}
+.life{stroke:#d0d7de;stroke-width:1.5}
+.acc{fill:#0969da}
+.accln{stroke:#0969da;stroke-width:2;fill:none}
+.accbox{fill:#ddf4ff;stroke:#0969da;stroke-width:2}
+.ok{fill:#1a7f37}
+.okln{stroke:#1a7f37;stroke-width:1.5;fill:none}
+.okbox{fill:#dafbe1;stroke:#1a7f37;stroke-width:2}
+.bad{fill:#cf222e}
+.tok{fill:#bf8700}
+.note{fill:#ffffff;stroke:#d0d7de;stroke-width:1.5}
+@media (prefers-color-scheme: dark){
+.bg{fill:#0d1117;stroke:#3d444d}
+.ink{fill:#f0f6fc}
+.mut{fill:#9198a1}
+.box{fill:#151b23;stroke:#3d444d}
+.ln{stroke:#656c76}
+.head{fill:#656c76}
+.life{stroke:#3d444d}
+.acc{fill:#4493f8}
+.accln{stroke:#4493f8}
+.accbox{fill:#121d2f;stroke:#4493f8}
+.ok{fill:#3fb950}
+.okln{stroke:#3fb950}
+.okbox{fill:#12261e;stroke:#3fb950}
+.bad{fill:#f85149}
+.tok{fill:#d29922}
+.note{fill:#0d1117;stroke:#3d444d}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.s1{animation:s1 10s linear infinite}@keyframes s1{0%,4%{opacity:0}8%,94%{opacity:1}100%{opacity:0}}.s2{animation:s2 10s linear infinite}@keyframes s2{0%,18%{opacity:0}22%,94%{opacity:1}100%{opacity:0}}.sm{animation:sm 10s linear infinite}@keyframes sm{0%,34%{opacity:0}38%,94%{opacity:1}100%{opacity:0}}.s3{animation:s3 10s linear infinite}@keyframes s3{0%,46%{opacity:0}50%,94%{opacity:1}100%{opacity:0}}.s4{animation:s4 10s linear infinite}@keyframes s4{0%,62%{opacity:0}66%,94%{opacity:1}100%{opacity:0}}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="head"/></marker><marker id="arrow-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ok"/></marker><marker id="arrow-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="acc"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="361" rx="10" class="bg"/>
+<text x="24" y="36" class="ink" font-size="15" font-weight="600">A 304 lets the client reuse its copy, with no body to download</text>
+<line x1="150" y1="92" x2="150" y2="338" class="life"/>
+<line x1="610" y1="92" x2="610" y2="338" class="life"/>
+<rect x="80" y="52" width="140" height="40" rx="8" class="box"/>
+<text x="150" y="77" class="ink" font-size="13" text-anchor="middle" font-weight="600">Client</text>
+<rect x="540" y="52" width="140" height="40" rx="8" class="box"/>
+<text x="610" y="77" class="ink" font-size="13" text-anchor="middle" font-weight="600">Server</text>
+<g class="s1"><line x1="150" y1="134" x2="610" y2="134" class="ln" marker-end="url(#arrow)"/><text x="380" y="124" class="ink" font-size="12" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">GET /books/42</text></g>
+<g class="s2"><line x1="610" y1="182" x2="150" y2="182" class="ln" marker-end="url(#arrow)"/><text x="380" y="172" class="ink" font-size="12" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">200 OK · ETag: "abc123" · full body</text></g>
+<g class="sm"><text x="380" y="224" class="mut" font-size="12" text-anchor="middle">60 seconds later, the stored copy is stale</text></g>
+<g class="s3"><line x1="150" y1="262" x2="610" y2="262" class="ln" marker-end="url(#arrow)"/><text x="380" y="252" class="ink" font-size="12" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">GET /books/42 · If-None-Match: "abc123"</text></g>
+<g class="s4"><line x1="610" y1="310" x2="150" y2="310" class="okln" marker-end="url(#arrow-ok)"/><text x="380" y="300" class="ok" font-size="12" text-anchor="middle" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace">304 Not Modified · no body</text></g>
+</svg>

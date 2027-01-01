@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="title">Each layer has one job, and the app servers keep no state</title>
+<desc id="desc">A request passes from the client through the CDN, the API gateway and the load balancer to the stateless app servers, which use a cache, a database and a queue with workers.</desc>
+<style>
+.bg{fill:#ffffff;stroke:#d0d7de}
+.ink{fill:#1f2328}
+.mut{fill:#59636e}
+.box{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1.5}
+.ln{stroke:#8c959f;stroke-width:1.5;fill:none}
+.dash{stroke-dasharray:4 4}
+.head{fill:#8c959f}
+.life{stroke:#d0d7de;stroke-width:1.5}
+.acc{fill:#0969da}
+.accln{stroke:#0969da;stroke-width:2;fill:none}
+.accbox{fill:#ddf4ff;stroke:#0969da;stroke-width:2}
+.ok{fill:#1a7f37}
+.okln{stroke:#1a7f37;stroke-width:1.5;fill:none}
+.okbox{fill:#dafbe1;stroke:#1a7f37;stroke-width:2}
+.bad{fill:#cf222e}
+.tok{fill:#bf8700}
+.note{fill:#ffffff;stroke:#d0d7de;stroke-width:1.5}
+@media (prefers-color-scheme: dark){
+.bg{fill:#0d1117;stroke:#3d444d}
+.ink{fill:#f0f6fc}
+.mut{fill:#9198a1}
+.box{fill:#151b23;stroke:#3d444d}
+.ln{stroke:#656c76}
+.head{fill:#656c76}
+.life{stroke:#3d444d}
+.acc{fill:#4493f8}
+.accln{stroke:#4493f8}
+.accbox{fill:#121d2f;stroke:#4493f8}
+.ok{fill:#3fb950}
+.okln{stroke:#3fb950}
+.okbox{fill:#12261e;stroke:#3fb950}
+.bad{fill:#f85149}
+.tok{fill:#d29922}
+.note{fill:#0d1117;stroke:#3d444d}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.hl{opacity:0}.hl-client{animation:hl-client 9s linear infinite}@keyframes hl-client{0%,0.00%{opacity:0}2.22%,8.89%{opacity:1}11.11%,100%{opacity:0}}.hl-cdn{animation:hl-cdn 9s linear infinite}@keyframes hl-cdn{0%,11.11%{opacity:0}13.33%,20.00%{opacity:1}22.22%,100%{opacity:0}}.hl-gateway{animation:hl-gateway 9s linear infinite}@keyframes hl-gateway{0%,22.22%{opacity:0}24.44%,31.11%{opacity:1}33.33%,100%{opacity:0}}.hl-balancer{animation:hl-balancer 9s linear infinite}@keyframes hl-balancer{0%,33.33%{opacity:0}35.56%,42.22%{opacity:1}44.44%,100%{opacity:0}}.hl-app{animation:hl-app 9s linear infinite}@keyframes hl-app{0%,44.44%{opacity:0}46.67%,53.33%{opacity:1}55.56%,100%{opacity:0}}.hl-cache{animation:hl-cache 9s linear infinite}@keyframes hl-cache{0%,55.56%{opacity:0}57.78%,64.44%{opacity:1}66.67%,100%{opacity:0}}.hl-database{animation:hl-database 9s linear infinite}@keyframes hl-database{0%,66.67%{opacity:0}68.89%,75.56%{opacity:1}77.78%,100%{opacity:0}}.hl-queue{animation:hl-queue 9s linear infinite}@keyframes hl-queue{0%,77.78%{opacity:0}80.00%,86.67%{opacity:1}88.89%,100%{opacity:0}}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="head"/></marker><marker id="arrow-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ok"/></marker><marker id="arrow-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="acc"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="559" rx="10" class="bg"/>
+<text x="24" y="36" class="ink" font-size="15" font-weight="600">Each layer has one job, and the app servers keep no state</text>
+<line x1="380" y1="112" x2="380" y2="136" class="ln" marker-end="url(#arrow)"/>
+<line x1="380" y1="192" x2="380" y2="216" class="ln" marker-end="url(#arrow)"/>
+<line x1="380" y1="272" x2="380" y2="296" class="ln" marker-end="url(#arrow)"/>
+<line x1="380" y1="352" x2="380" y2="376" class="ln" marker-end="url(#arrow)"/>
+<path d="M380 432V456M137 456H623" class="ln"/>
+<line x1="137" y1="456" x2="137" y2="480" class="ln" marker-end="url(#arrow)"/>
+<line x1="380" y1="456" x2="380" y2="480" class="ln" marker-end="url(#arrow)"/>
+<line x1="623" y1="456" x2="623" y2="480" class="ln" marker-end="url(#arrow)"/>
+<rect x="180" y="56" width="400" height="56" rx="8" class="box"/><rect x="180" y="56" width="400" height="56" rx="8" class="accbox hl hl-client"/><text x="380" y="80" class="ink" font-size="13" text-anchor="middle" font-weight="600">Client</text><text x="380" y="97" class="mut" font-size="12" text-anchor="middle">Browser, mobile app or another service</text>
+<rect x="180" y="136" width="400" height="56" rx="8" class="box"/><rect x="180" y="136" width="400" height="56" rx="8" class="accbox hl hl-cdn"/><text x="380" y="160" class="ink" font-size="13" text-anchor="middle" font-weight="600">CDN and edge</text><text x="380" y="177" class="mut" font-size="12" text-anchor="middle">Ends TLS and answers cached GET requests near the user</text>
+<rect x="180" y="216" width="400" height="56" rx="8" class="box"/><rect x="180" y="216" width="400" height="56" rx="8" class="accbox hl hl-gateway"/><text x="380" y="240" class="ink" font-size="13" text-anchor="middle" font-weight="600">API gateway</text><text x="380" y="257" class="mut" font-size="12" text-anchor="middle">Checks auth, applies rate limits and routes requests</text>
+<rect x="180" y="296" width="400" height="56" rx="8" class="box"/><rect x="180" y="296" width="400" height="56" rx="8" class="accbox hl hl-balancer"/><text x="380" y="320" class="ink" font-size="13" text-anchor="middle" font-weight="600">Load balancer</text><text x="380" y="337" class="mut" font-size="12" text-anchor="middle">Spreads requests across healthy servers</text>
+<rect x="180" y="376" width="400" height="56" rx="8" class="box"/><rect x="180" y="376" width="400" height="56" rx="8" class="accbox hl hl-app"/><text x="380" y="400" class="ink" font-size="13" text-anchor="middle" font-weight="600">App servers</text><text x="380" y="417" class="mut" font-size="12" text-anchor="middle">Stateless business logic. Any server takes any request.</text>
+<rect x="24" y="480" width="226" height="56" rx="8" class="box"/><rect x="24" y="480" width="226" height="56" rx="8" class="accbox hl hl-cache"/><text x="137" y="504" class="ink" font-size="13" text-anchor="middle" font-weight="600">Cache</text><text x="137" y="521" class="mut" font-size="12" text-anchor="middle">Hot data kept in memory</text>
+<rect x="267" y="480" width="226" height="56" rx="8" class="box"/><rect x="267" y="480" width="226" height="56" rx="8" class="accbox hl hl-database"/><text x="380" y="504" class="ink" font-size="13" text-anchor="middle" font-weight="600">Database</text><text x="380" y="521" class="mut" font-size="12" text-anchor="middle">The source of truth</text>
+<rect x="510" y="480" width="226" height="56" rx="8" class="box"/><rect x="510" y="480" width="226" height="56" rx="8" class="accbox hl hl-queue"/><text x="623" y="504" class="ink" font-size="13" text-anchor="middle" font-weight="600">Queue and workers</text><text x="623" y="521" class="mut" font-size="12" text-anchor="middle">Slow jobs, outside the request</text>
+</svg>
