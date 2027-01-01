@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 414" width="760" height="414" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<title id="title">Token bucket: short bursts pass, floods get 429</title>
+<desc id="desc">A bucket holds four tokens. Four requests in a burst each spend a token and reach the API. A fifth request finds the bucket empty and gets 429 Too Many Requests. Tokens then return one at a time, every two seconds.</desc>
+<style>
+.bg{fill:#ffffff;stroke:#d0d7de}
+.ink{fill:#1f2328}
+.mut{fill:#59636e}
+.box{fill:#f6f8fa;stroke:#d0d7de;stroke-width:1.5}
+.ln{stroke:#8c959f;stroke-width:1.5;fill:none}
+.dash{stroke-dasharray:4 4}
+.head{fill:#8c959f}
+.life{stroke:#d0d7de;stroke-width:1.5}
+.acc{fill:#0969da}
+.accln{stroke:#0969da;stroke-width:2;fill:none}
+.accbox{fill:#ddf4ff;stroke:#0969da;stroke-width:2}
+.ok{fill:#1a7f37}
+.okln{stroke:#1a7f37;stroke-width:1.5;fill:none}
+.okbox{fill:#dafbe1;stroke:#1a7f37;stroke-width:2}
+.bad{fill:#cf222e}
+.tok{fill:#bf8700}
+.note{fill:#ffffff;stroke:#d0d7de;stroke-width:1.5}
+@media (prefers-color-scheme: dark){
+.bg{fill:#0d1117;stroke:#3d444d}
+.ink{fill:#f0f6fc}
+.mut{fill:#9198a1}
+.box{fill:#151b23;stroke:#3d444d}
+.ln{stroke:#656c76}
+.head{fill:#656c76}
+.life{stroke:#3d444d}
+.acc{fill:#4493f8}
+.accln{stroke:#4493f8}
+.accbox{fill:#121d2f;stroke:#4493f8}
+.ok{fill:#3fb950}
+.okln{stroke:#3fb950}
+.okbox{fill:#12261e;stroke:#3fb950}
+.bad{fill:#f85149}
+.tok{fill:#d29922}
+.note{fill:#0d1117;stroke:#3d444d}
+}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+.rq,.ps,.rej,.cap{opacity:0}.tk1{animation:tk1 12s linear infinite}@keyframes tk1{0%,18.33%{opacity:1;transform:translateY(0)}19.58%{opacity:0;transform:translateY(0)}28.33%{opacity:0;transform:translateY(-140px)}29.17%{opacity:1;transform:translateY(-140px);animation-timing-function:ease-in}33.33%,100%{opacity:1;transform:translateY(0)}}.tk2{animation:tk2 12s linear infinite}@keyframes tk2{0%,15.00%{opacity:1;transform:translateY(0)}16.25%{opacity:0;transform:translateY(0)}45.00%{opacity:0;transform:translateY(-110px)}45.83%{opacity:1;transform:translateY(-110px);animation-timing-function:ease-in}50.00%,100%{opacity:1;transform:translateY(0)}}.tk3{animation:tk3 12s linear infinite}@keyframes tk3{0%,11.67%{opacity:1;transform:translateY(0)}12.92%{opacity:0;transform:translateY(0)}61.67%{opacity:0;transform:translateY(-80px)}62.50%{opacity:1;transform:translateY(-80px);animation-timing-function:ease-in}66.67%,100%{opacity:1;transform:translateY(0)}}.tk4{animation:tk4 12s linear infinite}@keyframes tk4{0%,8.33%{opacity:1;transform:translateY(0)}9.58%{opacity:0;transform:translateY(0)}78.33%{opacity:0;transform:translateY(-50px)}79.17%{opacity:1;transform:translateY(-50px);animation-timing-function:ease-in}83.33%,100%{opacity:1;transform:translateY(0)}}.rq1{animation:rq1 12s linear infinite}@keyframes rq1{0%,1.67%{opacity:0;transform:translateX(0)}2.50%{opacity:1}8.33%{opacity:1;transform:translateX(200px)}16.67%{opacity:1;transform:translateX(460px)}17.92%,100%{opacity:0;transform:translateX(460px)}}.ps1{animation:ps1 12s linear infinite}@keyframes ps1{0%,16.67%{opacity:0}17.50%,94.17%{opacity:1}96.67%,100%{opacity:0}}.rq2{animation:rq2 12s linear infinite}@keyframes rq2{0%,5.00%{opacity:0;transform:translateX(0)}5.83%{opacity:1}11.67%{opacity:1;transform:translateX(200px)}20.00%{opacity:1;transform:translateX(460px)}21.25%,100%{opacity:0;transform:translateX(460px)}}.ps2{animation:ps2 12s linear infinite}@keyframes ps2{0%,20.00%{opacity:0}20.83%,94.17%{opacity:1}96.67%,100%{opacity:0}}.rq3{animation:rq3 12s linear infinite}@keyframes rq3{0%,8.33%{opacity:0;transform:translateX(0)}9.17%{opacity:1}15.00%{opacity:1;transform:translateX(200px)}23.33%{opacity:1;transform:translateX(460px)}24.58%,100%{opacity:0;transform:translateX(460px)}}.ps3{animation:ps3 12s linear infinite}@keyframes ps3{0%,23.33%{opacity:0}24.17%,94.17%{opacity:1}96.67%,100%{opacity:0}}.rq4{animation:rq4 12s linear infinite}@keyframes rq4{0%,11.67%{opacity:0;transform:translateX(0)}12.50%{opacity:1}18.33%{opacity:1;transform:translateX(200px)}26.67%{opacity:1;transform:translateX(460px)}27.92%,100%{opacity:0;transform:translateX(460px)}}.ps4{animation:ps4 12s linear infinite}@keyframes ps4{0%,26.67%{opacity:0}27.50%,94.17%{opacity:1}96.67%,100%{opacity:0}}.rq5{animation:rq5 12s linear infinite}@keyframes rq5{0%,15.00%{opacity:0;transform:translateX(0)}15.83%{opacity:1}21.67%{opacity:1;transform:translateX(200px)}22.50%,100%{opacity:0;transform:translateX(200px)}}.rej{animation:rej 12s linear infinite}@keyframes rej{0%,21.67%{opacity:0}22.50%,31.67%{opacity:1}33.33%,100%{opacity:0}}.c1{animation:c1 12s linear infinite}@keyframes c1{0%,7.50%{opacity:1}8.33%,91.67%{opacity:0}92.92%,100%{opacity:1}}.c2{animation:c2 12s linear infinite}@keyframes c2{0%,8.33%{opacity:0}9.58%,20.83%{opacity:1}21.67%,100%{opacity:0}}.c3{animation:c3 12s linear infinite}@keyframes c3{0%,21.67%{opacity:0}22.92%,32.50%{opacity:1}33.33%,100%{opacity:0}}.c4{animation:c4 12s linear infinite}@keyframes c4{0%,33.33%{opacity:0}34.58%,90.83%{opacity:1}91.67%,100%{opacity:0}}
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="head"/></marker><marker id="arrow-ok" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="ok"/></marker><marker id="arrow-acc" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="acc"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="413" rx="10" class="bg"/>
+<text x="24" y="36" class="ink" font-size="15" font-weight="600">Token bucket: short bursts pass, floods get 429</text>
+<text x="24" y="57" class="mut" font-size="12">The bucket holds 4 tokens and gains 1 every 2 seconds. Each request spends one token.</text>
+<path d="M310 104V238Q310 246 318 246H382Q390 246 390 238V104" class="ln"/>
+<circle cx="350" cy="226" r="13" class="tok tk1"/>
+<circle cx="350" cy="196" r="13" class="tok tk2"/>
+<circle cx="350" cy="166" r="13" class="tok tk3"/>
+<circle cx="350" cy="136" r="13" class="tok tk4"/>
+<text x="404" y="160" class="mut" font-size="12">holds 4 tokens</text>
+<text x="404" y="178" class="mut" font-size="12">+1 every 2 s</text>
+<line x1="350" y1="246" x2="350" y2="280" class="ln dash"/>
+<line x1="140" y1="292" x2="338" y2="292" class="ln"/>
+<line x1="362" y1="292" x2="618" y2="292" class="ln" marker-end="url(#arrow)"/>
+<circle cx="350" cy="292" r="12" class="box"/>
+<text x="350" y="326" class="mut" font-size="12" text-anchor="middle">rate limiter</text>
+<rect x="30" y="267" width="110" height="50" rx="8" class="box"/>
+<text x="85" y="297" class="ink" font-size="13" text-anchor="middle" font-weight="600">Client</text>
+<rect x="620" y="267" width="110" height="50" rx="8" class="box"/>
+<text x="675" y="297" class="ink" font-size="13" text-anchor="middle" font-weight="600">API</text>
+<g transform="translate(150,292)"><circle r="7" class="acc rq rq1"/></g>
+<g transform="translate(150,292)"><circle r="7" class="acc rq rq2"/></g>
+<g transform="translate(150,292)"><circle r="7" class="acc rq rq3"/></g>
+<g transform="translate(150,292)"><circle r="7" class="acc rq rq4"/></g>
+<g transform="translate(150,292)"><circle r="7" class="acc rq rq5"/></g>
+<circle cx="350" cy="292" r="7" class="bad rej"/>
+<text x="368" y="276" class="bad rej" font-size="13" font-weight="600">429 Too Many Requests</text>
+<circle cx="654" cy="338" r="5" class="ok ps ps1"/>
+<circle cx="668" cy="338" r="5" class="ok ps ps2"/>
+<circle cx="682" cy="338" r="5" class="ok ps ps3"/>
+<circle cx="696" cy="338" r="5" class="ok ps ps4"/>
+<text x="675" y="360" class="mut" font-size="12" text-anchor="middle">passed: 200 OK</text>
+<text x="380" y="392" class="ink cap c1" font-size="13" text-anchor="middle">Quiet client: the bucket is full.</text>
+<text x="380" y="392" class="ink cap c2" font-size="13" text-anchor="middle">A burst arrives. Each of the first 4 requests spends a token.</text>
+<text x="380" y="392" class="ink cap c3" font-size="13" text-anchor="middle">Request 5 finds the bucket empty and gets 429.</text>
+<text x="380" y="392" class="ink cap c4" font-size="13" text-anchor="middle">Tokens come back at a steady rate, so the client can go again.</text>
+</svg>
